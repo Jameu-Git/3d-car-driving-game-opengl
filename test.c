@@ -1,4 +1,4 @@
-// 3D Car Driving Game
+// 3D Car Driving Game.
 
 #include <GL/glut.h>
 #include <math.h>
